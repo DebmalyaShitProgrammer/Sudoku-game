@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=solveBoard
+comment1.params=
+comment1.target=solveBoard()
+comment2.params=e
+comment2.target=void\ keyPressed(java.awt.event.KeyEvent)
+comment3.params=
+comment3.target=java.awt.Dimension\ getPreferredSize()
+comment4.params=e
+comment4.target=void\ keyPressed(java.awt.event.KeyEvent)
+comment5.params=num
+comment5.target=void\ selectNumber(int)
+numComments=6

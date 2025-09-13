@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=gameLogic
+comment1.params=
+comment1.target=boolean\ isValidSudoku()
+comment2.params=subgrid
+comment2.target=boolean\ isValidSubgrid(int[][])
+comment3.params=globalRow
+comment3.target=boolean\ isValidRow(int)
+comment4.params=globalCol
+comment4.target=boolean\ isValidColumn(int)
+comment5.params=
+comment5.target=void\ generateSudokuBoard()
+comment6.params=pr\ pc\ sr\ sc
+comment6.target=boolean\ fillBoard(int,\ int,\ int,\ int)
+comment7.params=pr\ pc\ sr\ sc
+comment7.target=boolean\ isPartialValid(int,\ int,\ int,\ int)
+comment8.params=blanks
+comment8.target=void\ maskBoard(int)
+numComments=9

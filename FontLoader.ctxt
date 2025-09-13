@@ -1,0 +1,5 @@
+#BlueJ class context
+comment0.target=FontLoader
+comment1.params=fontPath\ fontSize
+comment1.target=java.awt.Font\ loadFont(java.lang.String,\ float)
+numComments=2
